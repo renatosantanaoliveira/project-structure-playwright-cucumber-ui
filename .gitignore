@@ -1,0 +1,33 @@
+# Playwright
+test-results/
+playwright-report/
+.auth/
+
+# Cucumber
+cucumber-report/
+
+# Allure
+allure-results/
+allure-report/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.cache/
+.gradle/
