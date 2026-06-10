@@ -1,14 +1,12 @@
-# Playwright
+# Generated outputs
 test-results/
 playwright-report/
-.auth/
-
-# Cucumber
 cucumber-report/
-
-# Allure
 allure-results/
 allure-report/
+
+# Auth state — never commit session tokens
+.auth/
 
 # Dependencies
 node_modules/
@@ -30,4 +28,3 @@ Thumbs.db
 
 # Misc
 .cache/
-.gradle/
