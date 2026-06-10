@@ -1,3 +1,4 @@
+@allure.label.parentSuite:Login
 Feature: Login
   As a registered user
   I want to authenticate on Sauce Demo

@@ -1,3 +1,4 @@
+@allure.label.parentSuite:Cart
 Feature: Cart
   As a logged-in user
   I want to add products to the shopping cart
