@@ -35,10 +35,10 @@ jobs:
       PR_FROM_FORK: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Use Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 24.x
           cache: npm
@@ -71,7 +71,7 @@ jobs:
           fi
 
       - name: Restore Allure history
-        uses: actions/cache/restore@v5
+        uses: actions/cache/restore@v6
         with:
           path: .allure-history
           key: allure-history-${{ env.TEST_ENV }}-${{ github.run_id }}-${{ github.run_attempt }}
@@ -121,7 +121,7 @@ jobs:
 
       - name: Save Allure history
         if: always() && steps.preserve-allure-history.outputs.history_found == 'true'
-        uses: actions/cache/save@v5
+        uses: actions/cache/save@v6
         with:
           path: .allure-history
           key: allure-history-${{ env.TEST_ENV }}-${{ github.run_id }}-${{ github.run_attempt }}
